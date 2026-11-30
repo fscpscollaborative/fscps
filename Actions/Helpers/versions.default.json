@@ -440,8 +440,8 @@
       "EcommerceMicrosoftRepoBranch": "",
       "FSCPreviewVersionPackageId": "f5d57648-17b5-4462-a242-e733e934065b",
       "AppVersionGA": "10.0.2645.32",
-      "PlatformVersionLatest": "7.0.7996.147",
-      "AppVersionLatest": "10.0.2645.191",
+      "PlatformVersionLatest": "7.0.7996.148",
+      "AppVersionLatest": "10.0.2645.192",
       "PlatformVersionGA": "7.0.7996.33",
       "PlatformUpdate": 72,
       "FSCLatestQualityUpdatePackageId": "c286afa8-9aee-4696-8714-4b307df52380"
@@ -473,7 +473,7 @@
       "PlatformUpdate": 74,
       "FSCFinalQualityUpdatePackageId": "",
       "AppVersionGA": "",
-      "AppVersionLatest": "10.0.2919.46",
+      "AppVersionLatest": "10.0.2919.47",
       "FSCLatestQualityUpdatePackageId": "ea5c551d-01da-41ce-aeb5-644f8436ac81"
     },
     "version": "10.0.50"
