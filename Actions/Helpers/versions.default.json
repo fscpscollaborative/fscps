@@ -466,14 +466,14 @@
   {
     "data": {
       "FSCServiseUpdatePackageId": "ea5c551d-01da-41ce-aeb5-644f8436ac81",
-      "PlatformVersionLatest": "7.0.8358.42",
+      "PlatformVersionLatest": "7.0.8358.51",
       "FSCPreviewVersionPackageId": "2a44eae6-4991-4268-a156-c8e3607d8dd5",
       "PlatformVersionGA": "",
       "EcommerceMicrosoftRepoBranch": "",
       "PlatformUpdate": 74,
       "FSCFinalQualityUpdatePackageId": "",
       "AppVersionGA": "",
-      "AppVersionLatest": "10.0.2919.64",
+      "AppVersionLatest": "10.0.2919.75",
       "FSCLatestQualityUpdatePackageId": "ea5c551d-01da-41ce-aeb5-644f8436ac81"
     },
     "version": "10.0.50"
